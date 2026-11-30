@@ -1,10 +1,12 @@
 # AgilFrame Mobile SDK
 
-**Русский** · [English](README.en.md)
+**Русский** · [English](docs/en/README.md)
 
 Мобильные компоненты для встраивания звонка AgilFrame в приложение. Они открывают размещённый на Core виджет `/embed.html` в системном WebView и передают между приложением и виджетом команды и события.
 
 [Общий проект](https://github.com/GillHD/agilframe) · [AgilFrame Core](https://github.com/GillHD/agilframe-core) · [Руководство по интеграции](https://github.com/GillHD/agilframe-core/blob/main/agil/core/docs/mobile.md)
+
+[Каталог примеров внедрения](https://github.com/GillHD/agilframe-examples/blob/main/docs/README.md)
 
 ## Компоненты
 
